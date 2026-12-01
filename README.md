@@ -9,7 +9,7 @@ What I work on
 3) Topics: Medicaid, contraceptive access, maternal and child health
 
 Selected projects
-1) medicaid-fp-cba-illustrative: reproducible Python cost-benefit model of a Medicaid family planning benefit, built on simulated claims data, with sensitivity analysis and tests
+1) medicaid-fp-cba-illustrative:[https://github.com/WondiSM/medicaid-fp-cba-illustrative] reproducible Python cost-benefit model of a Medicaid family planning benefit, built on simulated claims data, with sensitivity analysis and tests
 
 2) More projects will be added here as they are published. Some of my work is under embargo or uses restricted data, so I share it as synthetic-data versions or on request.
 
