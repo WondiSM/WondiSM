@@ -39,7 +39,7 @@ Key features:
 ## Selected projects
 - **[Medicaid Family Planning Cost-Benefit Model](https://github.com/WondiSM/medicaid-fp-cba-illustrative)**: reproducible Python model (payer perspective) with deterministic and probabilistic sensitivity analysis and automated tests, built on simulated claims data.
 
-![Tornado chart](link-to-image-in-repo)
+![Tornado chart](https://github.com/WondiSM/medicaid-fp-cba-illustrative/blob/main/fig_tornado.png)
 
 *More projects covering health economics, real-world evidence, causal inference, and applied data science are in development. Some of my work is under embargo or uses restricted data, so I share it as synthetic-data versions or on request.*
 
