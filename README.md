@@ -28,11 +28,6 @@ I'm a health economist and Research Assistant Professor at East Tennessee State 
 
 *More projects covering health economics, real-world evidence, causal inference, and applied data science are in development. Some of my work is under embargo or uses restricted data, so I share it as synthetic-data versions or on request.*
 
-![Tornado chart from the cost-benefit model](https://raw.githubusercontent.com/WondiSM/medicaid-fp-cba-illustrative/main/fig_tornado.png)
-
-*More projects in health economics, real-world evidence and causal inference are in development. Some of my work is under embargo or uses restricted data, so I share it as synthetic-data versions or on request.*
-
-
 ## 🎯 **Research Interests**
 
 Health Economics & Outcomes Research (HEOR) · Health Economic Evaluation · Causal Inference · Real-World Evidence (RWE) · Health Policy · Health Technology Assessment · Healthcare Financing · Maternal & Reproductive Health
