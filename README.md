@@ -9,7 +9,7 @@ I combine applied econometrics, causal inference, and economic evaluation to gen
 I'm particularly interested in translating rigorous quantitative research into actionable evidence for healthcare decision-makers, payers, and policymakers.
 
 
-## Research & Technical Expertise
+## 🔬 Research & Technical Expertise
 
 - **Health Economics & HEOR:**  Cost-benefit analysis, budget impact analysis, healthcare cost and utilization analysis, economic modeling, and sensitivity analysis.
 
@@ -20,7 +20,7 @@ I'm particularly interested in translating rigorous quantitative research into a
 - **Reproducible Research:** Data validation, automated testing, version control, analytical documentation, and reproducible workflows.
 
 
-## Selected projects
+## 🚀 Selected projects
 
 - **[Medicaid Family Planning Cost-Benefit Model](https://github.com/WondiSM/medicaid-fp-cba-illustrative)**
 
@@ -40,7 +40,7 @@ A reproducible Python cost-benefit model of a Medicaid family planning benefit, 
 
 *More projects covering health economics, real-world evidence, causal inference, and applied data science are in development. Some of my work is under embargo or uses restricted data, so I share it as synthetic-data versions or on request.*
 
-## Technical Toolkit
+## 🛠️ Technical Toolkit
 
 - **Programming & Data Analysis:** Python (pandas, NumPy), SQL, R, Stata
 
