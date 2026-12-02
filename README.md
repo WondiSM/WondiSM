@@ -36,7 +36,10 @@ Key features:
 
 - Automated testing and reproducible workflows
 
-A reproducible Python cost-benefit model of a Medicaid family planning benefit, built on simulated claims data, with sensitivity analysis and tests
+## Selected projects
+- **[Medicaid Family Planning Cost-Benefit Model](https://github.com/WondiSM/medicaid-fp-cba-illustrative)**: reproducible Python model (payer perspective) with deterministic and probabilistic sensitivity analysis and automated tests, built on simulated claims data.
+
+![Tornado chart](link-to-image-in-repo)
 
 *More projects covering health economics, real-world evidence, causal inference, and applied data science are in development. Some of my work is under embargo or uses restricted data, so I share it as synthetic-data versions or on request.*
 
@@ -52,7 +55,7 @@ A reproducible Python cost-benefit model of a Medicaid family planning benefit, 
 
 ## 🎯 **Research Interests**
 
-Health Economics & Outcomes Research (HEOR) . Health Economic Evaluation . Causal Inference · Real-World Evidence (RWE) · Health Policy · Health Technology Assessment · Healthcare Financing · Maternal & Reproductive Health
+Health Economics & Outcomes Research (HEOR) · Health Economic Evaluation · Causal Inference · Real-World Evidence (RWE) · Health Policy · Health Technology Assessment · Healthcare Financing · Maternal & Reproductive Health
 
 
 ## 🤝 **Connect**
