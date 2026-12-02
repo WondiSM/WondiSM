@@ -4,15 +4,10 @@
 
 I'm a health economist and Research Assistant Professor at East Tennessee State University. I combine applied econometrics, causal inference and economic evaluation to generate evidence from real-world healthcare data, with a focus on Medicaid, reproductive and maternal health, and healthcare utilization and costs. I'm interested in turning rigorous quantitative research into actionable evidence for healthcare decision-makers, payers, and policymakers.
 
-13+ peer-reviewed publications · research funded by HRSA, Arnold Ventures, the Society of Family Planning, and a private foundation
-
-**13+ peer-reviewed publications** · research funded by **HRSA, Arnold Ventures, the Society of Family Planning** and a private foundation
-
-> 📄 **13+ peer-reviewed publications** · 💰 Research funded by HRSA, Arnold Ventures, the Society of Family Planning and a private foundation
 > **Highlights**
 - 📄 13+ peer-reviewed publications
-- 💰 Funded by HRSA, Arnold Ventures, the Society of Family Planning and a private foundation
-- 🏛️ Medicaid policy evaluation and economic modeling
+- 🎤 25+ presentations to academic, policy and non-technical audiences
+- 💰 Funded by Health Resources $ Services Administration (HRSA), Arnold Ventures, the Society of Family Planning,  and a private foundation
 
 ## 🔬 Methods and Skills
 
