@@ -50,11 +50,11 @@ A reproducible Python cost-benefit model of a Medicaid family planning benefit, 
 
 - **Reproducible Development:** Git, GitHub, pytest, and analytical documentation
 
-🎯 **Research Interests**
+## 🎯 **Research Interests**
 
 Health Economics & Outcomes Research (HEOR) . Health Economic Evaluation . Causal Inference · Real-World Evidence (RWE) · Health Policy · Health Technology Assessment · Healthcare Financing · Maternal & Reproductive Health
 
 
-## Connect
+## 🤝 **Connect**
 - [LinkedIn](https://www.linkedin.com/in/wondisamuel)
 - [Google Scholar](https://scholar.google.com/citations?user=0nYBDVUAAAAJ&hl=en)
