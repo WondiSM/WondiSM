@@ -1,6 +1,6 @@
 # Hi, I'm Wondi 👋
 
-I'm a Health Economist and Assistant Professor at East Tennessee State University (College of Public Health). I use causal inference and economic evaluation to study how health policies and programs affect access, outcomes and costs. This account is my health economics and outcomes research (HEOR) portfolio.
+I'm a Health Economist and Research Assistant Professor at East Tennessee State University (College of Public Health). I use causal inference and economic evaluation to study how health policies and programs affect access, outcomes and costs.
 
 ## What I work on
 - **Economic evaluation:** cost-benefit and budget-impact analysis from the payer perspective, with deterministic and probabilistic sensitivity analysis
