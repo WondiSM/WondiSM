@@ -6,6 +6,13 @@ I'm a health economist and Research Assistant Professor at East Tennessee State 
 
 13+ peer-reviewed publications · research funded by HRSA, Arnold Ventures, the Society of Family Planning, and a private foundation
 
+**13+ peer-reviewed publications** · research funded by **HRSA, Arnold Ventures, the Society of Family Planning** and a private foundation
+
+> 📄 **13+ peer-reviewed publications** · 💰 Research funded by HRSA, Arnold Ventures, the Society of Family Planning and a private foundation
+> **Highlights**
+- 📄 13+ peer-reviewed publications
+- 💰 Funded by HRSA, Arnold Ventures, the Society of Family Planning and a private foundation
+- 🏛️ Medicaid policy evaluation and economic modeling
 
 ## 🔬 Methods and Skills
 
