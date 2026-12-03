@@ -2,7 +2,7 @@
 
 ## Health Economist | HEOR | Real-World Evidence | Causal Inference
 
-I'm a health economist and Research Assistant Professor at East Tennessee State University. I combine applied econometrics, causal inference and economic evaluation to generate evidence from real-world healthcare data, with a focus on Medicaid, reproductive and maternal health, and healthcare utilization and costs. I'm interested in turning rigorous quantitative research into actionable evidence for healthcare decision-makers, payers, and policymakers.
+I'm a health economist, quantitative researcher, and Research Assistant Professor at East Tennessee State University. I combine applied econometrics, causal inference, economic evaluation, and data science to generate actionable evidence from real-world healthcare data such as claims data. My work focuses on evaluation of the impact of health policies and programs on healthcare utilization, health outcomes, and costs. I use Python, SQL, Stata, and R to develop rigorous, reproducible analyses that inform healthcare decision-making.
 
 > **Highlights**
 - 📄 13+ peer-reviewed publications
