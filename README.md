@@ -15,7 +15,7 @@ I'm a health economist, quantitative researcher, and Research Assistant Professo
 
 - **Real-World Evidence:** Medicaid claims analysis, observational study design, cohort construction, and healthcare outcomes research.
 
-- **Causal Inference & Econometrics:** Difference-in-differences (including staggered designs), interrupted time series, regression discontinuity, instrumental variables, and propensity score methods.
+- **Causal Inference & Econometrics:** Difference-in-differences (including staggered designs), interrupted time series, regression discontinuity, instrumental variables, inverse probability weighting, and propensity score matching.
 
 - **Tools:** Python (pandas, NumPy, matplotlib, pytest), SQL, Stata, R (learning), Tableau, Git and GitHub
 
@@ -28,11 +28,11 @@ I'm a health economist, quantitative researcher, and Research Assistant Professo
 
 ![Tornado chart](https://github.com/WondiSM/medicaid-fp-cba-illustrative/blob/main/fig_tornado.png)
 
-*More projects covering health economics, real-world evidence, causal inference, and applied data science are in development. Some of my work is under embargo or uses restricted data, so I share it as synthetic-data versions or on request.*
+*Additional projects in pharmaceutical pricing, demand estimation, real-world evidence, and healthcare economic evaluation are in development. Some research uses restricted data or is under embargo; public demonstrations therefore use synthetic data.*
 
 ## 🎯 **Research Interests**
 
-Health Economics & Outcomes Research (HEOR) · Health Economic Evaluation · Causal Inference · Real-World Evidence (RWE) · Health Policy · Health Technology Assessment · Healthcare Financing · Maternal & Reproductive Health
+Health Economics & Outcomes Research (HEOR) · Health Economic Evaluation · Real-World Evidence (RWE) · Causal Inference  · Health Policy · Health Technology Assessment · Healthcare Financing · Maternal & Reproductive Health
 
 
 ## 🤝 **Connect**
