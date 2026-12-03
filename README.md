@@ -7,7 +7,7 @@ I'm a health economist and Research Assistant Professor at East Tennessee State 
 > **Highlights**
 - 📄 13+ peer-reviewed publications
 - 🎤 25+ presentations to academic, policy and non-technical audiences
-- 💰 Funded by Health Resources $ Services Administration (HRSA), Arnold Ventures, the Society of Family Planning,  and a private foundation
+- 💰 Funded by Health Resources & Services Administration (HRSA), Arnold Ventures, the Society of Family Planning,  and a private foundation
 
 ## 🔬 Methods and Skills
 
@@ -17,7 +17,7 @@ I'm a health economist and Research Assistant Professor at East Tennessee State 
 
 - **Causal Inference & Econometrics:** Difference-in-differences (including staggered designs), interrupted time series, regression discontinuity, instrumental variables, and propensity score methods.
 
-- **Tools:** Python (pandas, NumPy, matplotlib, pytest), SQL, R, Stata, Tableau, Git and GitHub
+- **Tools:** Python (pandas, NumPy, matplotlib, pytest), SQL, Stata, R (learning), Tableau, Git and GitHub
 
 - **Reproducible Research:** Data validation, automated testing, version control, analytical documentation, and reproducible workflows.
 
