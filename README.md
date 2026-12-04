@@ -30,6 +30,10 @@ I'm a health economist, quantitative researcher, and Research Assistant Professo
 
 *Additional projects in pharmaceutical pricing, demand estimation, real-world evidence, and healthcare economic evaluation are in development. Some research uses restricted data or is under embargo; public demonstrations therefore use synthetic data.*
 
+![OTC Contraceptive Pricing, Demand Estimation, and Economic Evaluation](https://github.com/WondiSM)
+
+A reproducible Python-based health economics project evaluating stated price sensitivity, projected uptake, and public payer cost-benefit implications of over-the-counter oral contraception. Includes randomized price-survey simulation, ordinal regression, demand modeling, subgroup analysis, Monte Carlo validation, probabilistic sensitivity analysis, and an interactive Streamlit dashboard. All current results use simulated data and illustrative economic inputs.
+
 ## 🎯 **Research Interests**
 
 Health Economics & Outcomes Research (HEOR) · Health Economic Evaluation · Real-World Evidence (RWE) · Causal Inference  · Health Policy · Health Technology Assessment · Healthcare Financing · Maternal & Reproductive Health
